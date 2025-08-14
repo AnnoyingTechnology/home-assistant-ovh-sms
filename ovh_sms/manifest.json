@@ -1,0 +1,10 @@
+{
+  "domain": "ovh_sms",
+  "name": "OVH SMS",
+  "documentation": "https://github.com/AnnoyingTechnology/home-assistant-ovh-sms",
+  "iot_class": "cloud_push",
+  "requirements": ["ovh>=1.2.0"],
+  "codeowners": ["@AnnoyingTechnology"],
+  "loggers": ["ovh"],
+  "version": "0.1.0"
+}
